@@ -1,0 +1,18 @@
+# Node.js
+node_modules/
+dist/
+npm-debug.log
+.env
+.env.local
+
+# Java/Maven
+target/
+*.jar
+*.war
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
